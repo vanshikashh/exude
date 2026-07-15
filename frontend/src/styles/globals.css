@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+::selection {
+  background: #C1573F;
+  color: #F6F4EF;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #14141B;
+  color: #F6F4EF;
+}
+
+.hairline {
+  border-color: #2A2A33;
+}
+
+.hairline-paper {
+  border-color: #DAD5C8;
+}
+
+/* signature dna-strand chip */
+.dna-chip {
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+.dna-chip:hover {
+  transform: translateY(-3px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
