@@ -3,10 +3,7 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from app.database.db import init_db
 from app.api import users, uploads, wardrobe, style_profile, recommendations
-<<<<<<< HEAD
 from app.services.ml_service import ml_ready
-=======
->>>>>>> 5d370df902f89459bfe90f06b5619efdbad5a85d
 
 app = FastAPI(
     title="Exude API",
@@ -36,11 +33,7 @@ def root():
 
 @app.get("/health")
 def health():
-<<<<<<< HEAD
     return {"status": "healthy", "ml_ready": ml_ready()}
-=======
-    return {"status": "healthy"}
->>>>>>> 5d370df902f89459bfe90f06b5619efdbad5a85d
 
 
 app.include_router(users.router)
