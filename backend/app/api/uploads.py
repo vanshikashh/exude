@@ -4,7 +4,10 @@ from sqlalchemy.orm import Session
 from app.database.db import get_db, UploadedImage
 from app.models.schemas import UploadOut, UploadCategory
 from app.services.image_service import save_image
+<<<<<<< HEAD
 from app.services.ml_service import extract_style_features
+=======
+>>>>>>> 5d370df902f89459bfe90f06b5619efdbad5a85d
 
 router = APIRouter(prefix="/uploads", tags=["uploads"])
 
@@ -27,6 +30,7 @@ async def upload_image(
     db.add(record)
     db.commit()
     db.refresh(record)
+<<<<<<< HEAD
 
     # Feed the ML pipeline: computes a CLIP embedding + tags and stores it in
     # the vector store when ML deps are installed, otherwise this is a no-op
@@ -38,6 +42,8 @@ async def upload_image(
         item_id=record.id,
     )
 
+=======
+>>>>>>> 5d370df902f89459bfe90f06b5619efdbad5a85d
     return record
 
 

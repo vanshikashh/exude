@@ -9,7 +9,10 @@ backend/__pycache__/
 backend/**/__pycache__/
 backend/*.db
 backend/uploads/
+<<<<<<< HEAD
 backend/embeddings_store.json
+=======
+>>>>>>> 5d370df902f89459bfe90f06b5619efdbad5a85d
 
 # General
 .DS_Store
